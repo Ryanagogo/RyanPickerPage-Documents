@@ -16,6 +16,7 @@
  */
 const sidebars = {
   tutorialSidebar: [
+    'official-source',
     'intro',
     {
       type: 'category',
